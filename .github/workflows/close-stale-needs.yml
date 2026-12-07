@@ -8,7 +8,7 @@ on:
 
 jobs:
   close-needs-info:
-    runs-on: ubuntu-latest
+    runs-on: jog-4vcpu
     permissions:
       issues: write
     steps:
